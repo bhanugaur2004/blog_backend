@@ -28,7 +28,8 @@ const sendContactEmail = async (req, res) => {
         // });
 
         const transporter = nodemailer.createTransport({
-            host: "smtp.gmail.com",
+            // host: "smtp.gmail.com",
+            host: "smtp-relay.brevo.com",
             port: 587,            // ✅ use 587 instead of 465
             secure: false,        // ✅ must be false for 587
             auth: {
